@@ -3,9 +3,9 @@ import json
 
 # TELEGRAM
 open_weather_url = 'https://api.openweathermap.org/data/2.5/forecast'
-bot_token = '9052160568:AAFZQJvsMSF5EQQU91GQ4_PKbWjFj3CfakY'
-chat_id = '6530416678'
-open_weather_api= '18bc6f55efb9537851c5c488f0d4122c'
+bot_token = '90j3Cf*******akY'
+chat_id = '6*******6678'
+open_weather_api= '18bc******122c'
 
 parameters = {
     "lat": 26.4499,
